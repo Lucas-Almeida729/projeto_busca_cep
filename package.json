@@ -1,0 +1,12 @@
+{
+  "name": "06_cli_busca_cep",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Lucas Almeida e Angela Cristina",
+  "license": "ISC",
+  "description": "CLI Busca CEP"
+}
